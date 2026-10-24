@@ -287,7 +287,8 @@ Each scenario's `molecule.yml` then picks a subset of those platforms by name
 runtime by `create.yml` via a `lookup` on it. `molecule/shared/` also hosts
 the `create.yml` / `destroy.yml` playbooks each VM scenario symlinks, and the
 `collections.yml` they need on top of the role's own `requirements.yml` —
-molecule installs it at its `dependency` step. Molecule ignores the directory
+molecule installs it at its `dependency` step, and the `ansible-lint` job
+before linting. Molecule ignores the directory
 as a scenario because it carries no `molecule.yml`.
 
 Supported does not mean current: a platform stays in the list as long as we

@@ -61,7 +61,12 @@ ansible-lint:
           - molecule/**/*
           - tasks/**/*
           - vars/**/*
-  script: ansible-lint
+  # ansible-lint installs requirements.yml, not the scenarios' own
+  # collections.yml, and the image ships no collection since 26.10: without
+  # this, molecule/shared/ resolves no community.libvirt module.
+  script:
+    - ansible-galaxy collection install -r molecule/shared/collections.yml
+    - ansible-lint
 
 # ansible-lint never reads .j2 files, and the container scenarios skip every
 # task that renders one, so a template broken at the syntax level would
