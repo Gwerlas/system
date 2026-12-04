@@ -22,7 +22,6 @@
           alma9: sysconfig
           centos10s: keyfile
           alma10: keyfile
-          fedora43: keyfile
           fedora44: keyfile
           gentoo: networkd
       ansible.builtin.assert:

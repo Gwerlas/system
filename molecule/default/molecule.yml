@@ -44,10 +44,6 @@ platforms:
     groups:
       - redhat_like
     memory: 2
-  - name: fedora43
-    groups:
-      - redhat_like
-    memory: 2
   - name: fedora44
     groups:
       - redhat_like

@@ -70,12 +70,6 @@ platforms:
     memory: 2
     extra_disks: *extra_disks
     extra_networks: *extra_networks
-  - name: fedora43
-    groups:
-      - redhat_like
-    memory: 2
-    extra_disks: *extra_disks
-    extra_networks: *extra_networks
   - name: fedora44
     groups:
       - redhat_like

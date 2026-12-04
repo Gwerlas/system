@@ -71,11 +71,6 @@ platforms:
     pre_build_image: true
     override_command: false
     systemd: always
-  - name: fedora43
-    image: docker.io/gwerlas/ansible-guest-fedora:43
-    pre_build_image: true
-    override_command: false
-    systemd: always
   - name: fedora44
     image: docker.io/gwerlas/ansible-guest-fedora:44
     pre_build_image: true
